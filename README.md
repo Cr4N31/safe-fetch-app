@@ -1,6 +1,6 @@
-# 🧠 Project 3 --- Safe Fetch with Cleanup (React)
+#  Project 3 --- Safe Fetch with Cleanup (React)
 
-## 📌 Overview
+##  Overview
 
 This project demonstrates how to safely perform asynchronous data
 fetching in React using `useEffect`, while preventing memory leaks and
@@ -12,9 +12,9 @@ updates
 
 ------------------------------------------------------------------------
 
-## 🎯 Learning Objectives
+##  Learning Objectives
 
-By building this project, you learn how to:
+By building this project, I learnt how to:
 
 -   Fetch data using `async/await`
 -   Handle loading and error states correctly
@@ -25,7 +25,7 @@ By building this project, you learn how to:
 
 ------------------------------------------------------------------------
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 -   React
 -   JavaScript (ES6+)
@@ -34,7 +34,7 @@ By building this project, you learn how to:
 
 ------------------------------------------------------------------------
 
-## 📂 Project Structure
+##  Project Structure
 
     src/
     ├── App.jsx
@@ -43,7 +43,7 @@ By building this project, you learn how to:
 
 ------------------------------------------------------------------------
 
-## 🚀 How It Works
+##  How It Works
 
 1.  When the `FetchData` component **mounts**:
     -   A fetch request is started
@@ -59,7 +59,7 @@ By building this project, you learn how to:
 
 ------------------------------------------------------------------------
 
-## 🔐 Key Safety Pattern Used
+##  Key Safety Pattern Used
 
 ``` js
 const controller = new AbortController();
@@ -87,7 +87,7 @@ catch (err) {
 
 ------------------------------------------------------------------------
 
-## ⚠️ Important Notes
+##  Important Notes
 
 -   `setLoading(false)` is **not placed in `finally`**
     -   `finally` runs even when a fetch is aborted
@@ -97,7 +97,7 @@ catch (err) {
 
 ------------------------------------------------------------------------
 
-## 🧪 How to Test Cleanup
+##  How to Test Cleanup
 
 1.  Load the app
 2.  Immediately unmount the `FetchData` component
@@ -109,7 +109,7 @@ catch (err) {
 
 ------------------------------------------------------------------------
 
-## 📈 Skills Demonstrated
+##  Skills Demonstrated
 
 -   Intermediate React Hooks usage
 -   Async lifecycle awareness
@@ -119,7 +119,7 @@ catch (err) {
 
 ------------------------------------------------------------------------
 
-## ✅ Status
+##  Status
 
 ✔️ Complete\
 ✔️ Production-safe\
@@ -127,7 +127,7 @@ catch (err) {
 
 ------------------------------------------------------------------------
 
-## 🔜 Next Steps
+##  Next Steps
 
 -   Refetch data when dependencies change
 -   Add query parameters / pagination
